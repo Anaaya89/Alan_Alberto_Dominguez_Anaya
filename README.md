@@ -24,5 +24,5 @@ I am currently developing skills in data analysis, visualization and applied ana
 - Data-driven marketing strategies
 
 ## Contact
-- LinkedIn: (tu link)
-- Email: (tu correo)
+- LinkedIn: www.linkedin.com/in/alanndominguez
+- Email: anaya9875@gmai.com
